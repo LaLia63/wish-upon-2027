@@ -6,7 +6,7 @@ import { AudioSettingsProvider } from "./context/AudioSettingsProvider.jsx";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename="/wish-upon-2027">
       <AudioSettingsProvider>
         <App />
       </AudioSettingsProvider>
