@@ -1,0 +1,57 @@
+.wish-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+
+  padding: 16px 32px;
+
+  color: #fff9e8;
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 1px;
+
+  background: linear-gradient(135deg,
+      rgba(255, 224, 160, 0.3),
+      rgba(190, 150, 255, 0.22));
+
+  border: 1px solid rgba(255, 230, 175, 0.9);
+  border-radius: 50px;
+
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+
+  box-shadow:
+    0 0 12px rgba(255, 220, 150, 0.3),
+    0 0 28px rgba(255, 205, 120, 0.2),
+    inset 0 0 12px rgba(255, 255, 255, 0.12);
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.wish-button:hover {
+  transform: translateY(-4px) scale(1.04);
+
+  background: linear-gradient(135deg,
+      rgba(255, 224, 160, 0.45),
+      rgba(190, 150, 255, 0.35));
+
+  border-color: #fff2c8;
+
+  box-shadow:
+    0 0 18px rgba(255, 225, 160, 0.6),
+    0 0 38px rgba(255, 205, 120, 0.4);
+}
+
+.wish-button-star {
+  color: #fff0b9;
+  font-size: 22px;
+  text-shadow: 0 0 10px #ffd36e;
+  transition: transform 0.3s ease;
+}
+
+.wish-button:hover .wish-button-star {
+  transform: rotate(45deg) scale(1.3);
+}

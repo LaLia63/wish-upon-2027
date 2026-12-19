@@ -1,0 +1,269 @@
+.wish-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px;
+
+  background: rgba(5, 5, 25, 0.65);
+
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  animation: wishOverlayIn 0.3s ease;
+}
+
+.wish-modal {
+  position: relative;
+
+  width: 100%;
+  max-width: 460px;
+
+  padding: 42px 38px 30px;
+
+  color: #fff;
+
+  text-align: center;
+
+  background: linear-gradient(145deg,
+      rgba(40, 30, 75, 0.88),
+      rgba(15, 15, 45, 0.94));
+
+  border: 1px solid rgba(255, 225, 170, 0.35);
+  border-radius: 26px;
+
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+
+  box-shadow:
+    0 20px 80px rgba(0, 0, 0, 0.4),
+    0 0 35px rgba(255, 205, 140, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+
+  animation: wishModalIn 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.wish-modal-close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 34px;
+  height: 34px;
+
+  color: rgba(255, 255, 255, 0.75);
+
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.wish-modal-close:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.18);
+  transform: rotate(90deg);
+}
+
+.wish-modal-decoration {
+  display: flex;
+  justify-content: center;
+
+  margin-bottom: 18px;
+
+  color: #ffe5a6;
+
+  filter: drop-shadow(0 0 12px rgba(255, 215, 140, 0.7));
+}
+
+.wish-modal-eyebrow {
+  margin-bottom: 13px;
+
+  color: #f4dcae;
+
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 3px;
+}
+
+.wish-modal h2 {
+  margin-bottom: 14px;
+
+  color: #fff;
+
+  font-family: "Outfit", sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.wish-modal h2 span {
+  color: #ffe5a6;
+
+  text-shadow: 0 0 18px rgba(255, 215, 140, 0.45);
+}
+
+.wish-modal-description {
+  max-width: 330px;
+
+  margin: 0 auto 28px;
+
+  color: rgba(255, 255, 255, 0.75);
+
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+.wish-input-label {
+  display: block;
+
+  margin-bottom: 10px;
+
+  color: #f4dcae;
+
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 2px;
+
+  text-align: left;
+}
+
+.wish-input {
+  width: 100%;
+  min-height: 115px;
+
+  padding: 16px;
+
+  color: #fff;
+  font-family: "Outfit", sans-serif;
+  font-size: 14px;
+  line-height: 1.7;
+
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 14px;
+
+  outline: none;
+  resize: vertical;
+
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.wish-input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.wish-input:focus {
+  border-color: rgba(255, 220, 155, 0.7);
+  box-shadow: 0 0 18px rgba(255, 215, 140, 0.12);
+}
+
+.wish-modal-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 12px;
+
+  margin-top: 18px;
+}
+
+.wish-character-count {
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 11px;
+}
+
+.wish-submit-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 12px 20px;
+
+  color: #30213d;
+  font-family: "Outfit", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+
+  background: linear-gradient(135deg, #fff0c5, #f4cf8c);
+  border: none;
+  border-radius: 50px;
+
+  cursor: pointer;
+
+  box-shadow: 0 0 20px rgba(255, 215, 140, 0.2);
+
+  transition: all 0.3s ease;
+}
+
+.wish-submit-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 0 25px rgba(255, 215, 140, 0.45);
+}
+
+.wish-submit-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.wish-modal-footer {
+  margin-top: 25px;
+
+  color: rgba(255, 230, 190, 0.7);
+
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+@keyframes wishOverlayIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes wishModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px) scale(0.94);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 480px) {
+  .wish-modal {
+    padding: 38px 23px 25px;
+    border-radius: 22px;
+  }
+
+  .wish-modal h2 {
+    font-size: 27px;
+  }
+
+  .wish-modal-description {
+    font-size: 13px;
+  }
+
+  .wish-submit-button {
+    padding: 11px 16px;
+    font-size: 12px;
+  }
+}
